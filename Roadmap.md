@@ -13,4 +13,4 @@
 ### V0.1.8
 * `autocommitt gen` `-p` `--push` : auto push the changes
 * `autocommitt gen` `-e` `--edit` : editable commit messages
-* `autocommit history` `-n` `--limit` : view commit history
+* `autocommitt history` `-n` `--limit` : view commit history
