@@ -1,8 +1,8 @@
 ## Alpha-versions (Linux and MacOS)
 ### V0.1.6
-* `autocommitt run` : activate ollama server, installs ollama if not present
-* `autocommitt kill`: deactivate ollama server
+* `autocommitt start` : activate ollama server, installs ollama if not present
 * `autocommitt gen` : generates commit messages
+* `autocommitt stop`: deactivate ollama server
 
 ### V0.1.7
 *  improved error handling
