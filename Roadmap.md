@@ -5,6 +5,7 @@
 * `autocommitt gen` : generates commit messages
 
 ### V0.1.7
+*  improved error handling
 * `autocommitt use`  : use any specific model
 * `autocommitt list` : lists all available models in tabular format
 * `autocommitt rm`   : remove any specific model
